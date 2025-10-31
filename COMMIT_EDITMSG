@@ -1,0 +1,9 @@
+Add video download functionality from Sora links
+
+Implement backend API endpoints for video extraction and download proxying, along with frontend UI updates to display video metadata and initiate downloads.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 2a367d77-1c0d-45dc-ba76-451c33f0619f
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: 9aa10430-289c-4cce-97f2-d1360b2ae3d5
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/693bbcf6-2939-435e-8db8-cf0b06016b91/2a367d77-1c0d-45dc-ba76-451c33f0619f/hXTIq4w
